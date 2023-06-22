@@ -1,5 +1,7 @@
 ```c++
-// C++ file
+// // main.cpp
+// build this to a DLL, using, e.g., cl /LD main.cpp
+// put main.dll in the root directory of your Unity project
 
 #define DLL_EXPORT extern "C" __declspec(dllexport)
 
@@ -12,6 +14,7 @@ DLL_EXPORT int foo() {
 
 ```c#
 // C# script
+// put this in the Assets folder and attach to, e.g., the camera object
 
 using System;
 using System.Collections;
