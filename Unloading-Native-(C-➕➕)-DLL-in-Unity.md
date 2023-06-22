@@ -13,7 +13,7 @@ DLL_EXPORT int foo() {
 ```
 
 ```c#
-// C# script
+// // Cow.cs
 // put this in the Assets folder and attach to, e.g., the camera object
 
 using System;
