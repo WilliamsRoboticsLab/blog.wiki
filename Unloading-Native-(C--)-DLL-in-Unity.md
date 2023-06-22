@@ -1,4 +1,6 @@
 ```c++
+// C++ file
+
 #define DLL_EXPORT extern "C" __declspec(dllexport)
 
 int i;
@@ -9,6 +11,8 @@ DLL_EXPORT int foo() {
 ```
 
 ```c#
+// C# script
+
 using System;
 using System.Collections;
 using System.Collections.Generic;
